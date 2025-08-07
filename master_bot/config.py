@@ -36,7 +36,7 @@ class MasterConfig:
     
     # Crypto Configuration
     CRYPTO_ENABLED = os.getenv("CRYPTO_ENABLED", "true").lower() == "true"
-    DEFAULT_DOLLAR_PRICE = float(os.getenv("DEFAULT_DOLLAR_PRICE", "50000"))
+    DEFAULT_DOLLAR_PRICE = int(os.getenv("DEFAULT_DOLLAR_PRICE", "50000"))
     
     # Pricing (تومان)
     MONTHLY_PRICE = int(os.getenv("MONTHLY_PRICE", "200000"))  # 200 هزار تومان
